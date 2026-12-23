@@ -1,0 +1,52 @@
+{
+  "role": "scout",
+  "frameW": 136,
+  "frameH": 144,
+  "baselineY": 138,
+  "centerX": 68,
+  "characterHeight": 124,
+  "rows": {
+    "walk_down": {
+      "row": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "walk_up": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "walk_right": {
+      "row": 2,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "idle": {
+      "row": 3,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "work": {
+      "row": 4,
+      "frames": 6,
+      "fps": 9,
+      "loop": true
+    },
+    "nap": {
+      "row": 5,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "cheer": {
+      "row": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    }
+  }
+}

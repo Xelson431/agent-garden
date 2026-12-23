@@ -1,0 +1,17 @@
+services:
+  agent-garden:
+    build: .
+    image: agent-garden
+    ports:
+      # Host-local by default. For phone access on the same Wi-Fi, change to "4317:4317".
+      - "127.0.0.1:4317:4317"
+    volumes:
+      # The project the garden watches, read-only. Point the left side at your code repo.
+      - ./:/project:ro
+      # Live data: mount your harness session dirs read-only and drop --demo below, e.g.
+      # - ~/.local/share/opencode:/home/node/.local/share/opencode:ro
+      # - ~/.claude/projects:/home/node/.claude/projects:ro
+      # - ~/.codex/sessions:/home/node/.codex/sessions:ro
+    # --demo shows the scripted troupe so the container is useful out of the box.
+    command: ["node", "dist/node/cli.js", "--no-open", "--host", "0.0.0.0", "--port", "4317", "--root", "/project", "--demo"]
+    restart: unless-stopped

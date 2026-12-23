@@ -1,0 +1,9 @@
+{
+  "name": "Example Role Pack",
+  "version": "1.0.0",
+  "description": "A tiny example mod that teaches the garden two custom agent names. Copy this folder, edit the rules, or add a maps[] array to ship your own diorama.",
+  "roles": [
+    { "match": "my-custom-*", "role": "starfarer" },
+    { "match": "release-captain", "role": "keeper" }
+  ]
+}

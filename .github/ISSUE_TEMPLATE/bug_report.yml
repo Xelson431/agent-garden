@@ -1,0 +1,84 @@
+name: Bug report
+description: Something in the garden broke, looked wrong, or didn't match the docs.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! **Please redact secrets** — no API keys, passwords, tokens, or raw session transcripts. Error snippets and screenshots are plenty.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what you saw. Include any error text or console output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the map id, live or demo mode, how you launched the bridge, and what you clicked.
+      placeholder: |
+        1. Run `node dist/node/cli.js --demo --map garden-square`
+        2. Open http://127.0.0.1:4317
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Is this about a map anchor or visual?
+      options:
+        - No — behavior, API, adapter, or CLI
+        - Map anchor or station placement
+        - Visual, rendering, or animation
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Agent Garden version
+      description: Output of `agent-garden --version`, or the commit SHA if running from a clone.
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      description: Output of `node --version`.
+    validations:
+      required: true
+  - type: input
+    id: os-browser
+    attributes:
+      label: OS and browser
+      description: e.g. macOS 15, Chrome 131 — or Ubuntu 24.04, Firefox 133. Say "n/a" if it never reached a browser.
+    validations:
+      required: true
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Harness
+      options:
+        - Demo mode
+        - OpenCode
+        - Claude Code
+        - Codex
+        - Multiple harnesses
+        - None (bridge/CLI only)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs
+      description: Drag in screenshots (desktop and phone width help for layout/anchor bugs) or paste bridge/browser output. Redact tokens, keys, and private paths first.

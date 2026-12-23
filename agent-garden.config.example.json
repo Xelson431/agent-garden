@@ -1,0 +1,13 @@
+{
+  "map": "garden-square",
+  "port": 4317,
+  "host": "127.0.0.1",
+  "open": true,
+  "demo": false,
+  "ambient": true,
+  "mods": ["mods"],
+  "roles": [
+    { "match": "release-captain", "role": "keeper" },
+    { "match": "my-custom-*", "role": "artisan" }
+  ]
+}
